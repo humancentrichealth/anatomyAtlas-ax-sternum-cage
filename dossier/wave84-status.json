@@ -1,0 +1,9 @@
+{
+  "job": "AX-STERNUM-CAGE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Adult anterior thoracic sternum, bilateral costal cartilages 1\u201310 and interchondral contacts, with a representative right third sternocostal synovial cleft and a measured naturally open retrosternal region.",
+  "openScope": "Scope is an adult synthetic anterior wall. Bony ribs and visceral mediastinal tissues are outside this chart. The retrosternal region remains open and its ordinary lumen triangle gate is intentionally unmet under the user-approved open-anatomy rule. The right third cleft models an enlarged teaching interval. The second intra-articular ligament, real respiratory mechanics and qualified clinical review remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2"
+}

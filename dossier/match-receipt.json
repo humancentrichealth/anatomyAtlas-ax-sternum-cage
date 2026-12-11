@@ -1,0 +1,728 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2",
+  "handoff_bytes": 62679,
+  "handoff_sha256": "98f0809ebb47f787e0ecb3fbe9a18ba900a20b3521dfd02d5cd2d0d7a40a0e97",
+  "checked_at": "2026-11-29T22:59:25.056338+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+      "bytes": 487488,
+      "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245",
+      "claimed": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.sdfb",
+      "bytes": 261568,
+      "sha256": "cc7db4fa3d8c27de3427ebc062140691cdf8e25f0130b1fed4c4cbe8f5aa7fa6",
+      "claimed": "cc7db4fa3d8c27de3427ebc062140691cdf8e25f0130b1fed4c4cbe8f5aa7fa6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.hmc",
+      "bytes": 5786707,
+      "sha256": "c4bd8a6238f8636662e077ae0d2ad696d2d896ef615205ca34ed82065284154c",
+      "claimed": "c4bd8a6238f8636662e077ae0d2ad696d2d896ef615205ca34ed82065284154c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.q42",
+      "bytes": 9428,
+      "sha256": "86c682a8ff2a027770f190beff0524f16b08293377e6eb7e61754ff1dab83130",
+      "claimed": "86c682a8ff2a027770f190beff0524f16b08293377e6eb7e61754ff1dab83130"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\element.q42",
+      "bytes": 9428,
+      "sha256": "29f0bba0163cfe648c4ef15432197cdada67b4e44f6957d67619e42e3f2e9311",
+      "claimed": "29f0bba0163cfe648c4ef15432197cdada67b4e44f6957d67619e42e3f2e9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 399003,
+      "sha256": "f40abf8e3792516ce88d7dcdeabb03e7e6de9ad92e4463c5825cc863421e077c",
+      "claimed": "f40abf8e3792516ce88d7dcdeabb03e7e6de9ad92e4463c5825cc863421e077c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 288917,
+      "sha256": "da63c9ff82e5363f0ca7eacc20cf0d086cf8b214725c3e6bec840b226317e7b4",
+      "claimed": "da63c9ff82e5363f0ca7eacc20cf0d086cf8b214725c3e6bec840b226317e7b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 459315,
+      "sha256": "b52da399c4eb64aa065b3ae9295f5e74cb7f14c9e051028041adbb66fcb1da02",
+      "claimed": "b52da399c4eb64aa065b3ae9295f5e74cb7f14c9e051028041adbb66fcb1da02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\geometry-qualification.json",
+      "bytes": 69446,
+      "sha256": "5620d127b7eee89ef5f71d371f283e2059933ac14b6da234d50d68e57a9ab5f4",
+      "claimed": "5620d127b7eee89ef5f71d371f283e2059933ac14b6da234d50d68e57a9ab5f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\model-validation.json",
+      "bytes": 7667,
+      "sha256": "28e2e6022240cf0cd3c969475f41bb5ff552f35eebb584b7f891405e23563ead",
+      "claimed": "28e2e6022240cf0cd3c969475f41bb5ff552f35eebb584b7f891405e23563ead"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\parameter-ledger.json",
+      "bytes": 2699,
+      "sha256": "bef18788a7fbe259a854aeb5655d21f67415c0c4345b4ccf62cfce112025d389",
+      "claimed": "bef18788a7fbe259a854aeb5655d21f67415c0c4345b4ccf62cfce112025d389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\semantic-parity.json",
+      "bytes": 294055,
+      "sha256": "b30cd47053c26a0ea12c081042850166ea14c4ee0381a0506db41c4cef7a77b8",
+      "claimed": "b30cd47053c26a0ea12c081042850166ea14c4ee0381a0506db41c4cef7a77b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\source-register.json",
+      "bytes": 3001,
+      "sha256": "d633c9d07df98575ab8103011d2ac39f7cc58a62173bb35f43de5ba21c781c22",
+      "claimed": "d633c9d07df98575ab8103011d2ac39f7cc58a62173bb35f43de5ba21c781c22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\hmc-member-evidence.json",
+      "bytes": 3543,
+      "sha256": "5abcf33ff91457fc36ec941bbd9e1746aa51334b07f5f9a8d5fed68359fa27ba",
+      "claimed": "5abcf33ff91457fc36ec941bbd9e1746aa51334b07f5f9a8d5fed68359fa27ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\verify-native.json",
+      "bytes": 2167,
+      "sha256": "19690350a09c80d7a2937214b8f327ba088fb4fbd9523ffe7a96e4e5ac1c372d",
+      "claimed": "19690350a09c80d7a2937214b8f327ba088fb4fbd9523ffe7a96e4e5ac1c372d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 3932,
+      "sha256": "b2586a7ef841ca2bacb36667082585abc5a91b1d88b483196a715611a982baea",
+      "claimed": "b2586a7ef841ca2bacb36667082585abc5a91b1d88b483196a715611a982baea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\native-view-observations.json",
+      "bytes": 1442,
+      "sha256": "16b9d50ea1682224459adcb18ca5f566476cb93268f981a830848ff6abaeaac5",
+      "claimed": "16b9d50ea1682224459adcb18ca5f566476cb93268f981a830848ff6abaeaac5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\selection.json",
+      "bytes": 6576,
+      "sha256": "dd831e7e9e7d13d752d15be44d00b9fcec0546ecaf87f06c73b02d8a1608f7e9",
+      "claimed": "dd831e7e9e7d13d752d15be44d00b9fcec0546ecaf87f06c73b02d8a1608f7e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.hmc",
+      "bytes": 5786707,
+      "sha256": "c4bd8a6238f8636662e077ae0d2ad696d2d896ef615205ca34ed82065284154c",
+      "claimed": "c4bd8a6238f8636662e077ae0d2ad696d2d896ef615205ca34ed82065284154c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\handoff.py",
+      "bytes": 3866,
+      "sha256": "50b50e6ce8e410dc1ed7c6a51d7cd32461dea0f51acf22718c6536c906796c51",
+      "claimed": "50b50e6ce8e410dc1ed7c6a51d7cd32461dea0f51acf22718c6536c906796c51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\author.py",
+      "bytes": 13370,
+      "sha256": "ae469dfbb51cf1ee6bfe4e6589baa781acfc09b6da14642dd6a5a34e155d91e8",
+      "claimed": "ae469dfbb51cf1ee6bfe4e6589baa781acfc09b6da14642dd6a5a34e155d91e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\semantics.py",
+      "bytes": 9036,
+      "sha256": "1d14e5efe136c6c567e3b14db7c10d42bc9635fa5364fe0adee03c362a4193a9",
+      "claimed": "1d14e5efe136c6c567e3b14db7c10d42bc9635fa5364fe0adee03c362a4193a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\complete.py",
+      "bytes": 14653,
+      "sha256": "59d26bfc49912087465b8372c7cd392a1ae4eca23271db1289805df5bb5232b4",
+      "claimed": "59d26bfc49912087465b8372c7cd392a1ae4eca23271db1289805df5bb5232b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\source.vibe",
+      "bytes": 481046,
+      "sha256": "d4afcbe059d21a10f9a7ecd903bc5a9666f909a22b467b69384a3db47c8fec27",
+      "claimed": "d4afcbe059d21a10f9a7ecd903bc5a9666f909a22b467b69384a3db47c8fec27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\repack.vibe",
+      "bytes": 2246,
+      "sha256": "8063b11a01e2da58d37b506816fc44d6845d2a8151a1187f10f04f64b4e84f3c",
+      "claimed": "8063b11a01e2da58d37b506816fc44d6845d2a8151a1187f10f04f64b4e84f3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.q42",
+      "bytes": 9428,
+      "sha256": "86c682a8ff2a027770f190beff0524f16b08293377e6eb7e61754ff1dab83130",
+      "claimed": "86c682a8ff2a027770f190beff0524f16b08293377e6eb7e61754ff1dab83130"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7",
+      "claimed": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\chondrosternal-synovial-cleft-lumen.sdfb",
+      "bytes": 202816,
+      "sha256": "408e734b17420bb3e0ec8d378ea4076a04ea9dcad02ab4fdfe6dc404ccf9a1d8",
+      "claimed": "408e734b17420bb3e0ec8d378ea4076a04ea9dcad02ab4fdfe6dc404ccf9a1d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\element.n3",
+      "bytes": 23069,
+      "sha256": "3e4907c7717ed916181d5c1a7fa8aa1ec51ab3f9dbf4aa4d887203a6197774cf",
+      "claimed": "3e4907c7717ed916181d5c1a7fa8aa1ec51ab3f9dbf4aa4d887203a6197774cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\element.q42",
+      "bytes": 9428,
+      "sha256": "29f0bba0163cfe648c4ef15432197cdada67b4e44f6957d67619e42e3f2e9311",
+      "claimed": "29f0bba0163cfe648c4ef15432197cdada67b4e44f6957d67619e42e3f2e9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\element.shacl.ttl",
+      "bytes": 1033,
+      "sha256": "c83b46d9beb32845cc6914cbfdb6e6446131ba86094d04ece7e4084350e0d248",
+      "claimed": "c83b46d9beb32845cc6914cbfdb6e6446131ba86094d04ece7e4084350e0d248"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\element.shex",
+      "bytes": 291,
+      "sha256": "eed9280a7b57d71d5bd87168f67e7a3b5ecee67f03482def13946b9cd125e229",
+      "claimed": "eed9280a7b57d71d5bd87168f67e7a3b5ecee67f03482def13946b9cd125e229"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 1149,
+      "sha256": "0a9b971fde809432c0fd3f7a551fa4d3be235faaa1ddb772691ae35ff4107792",
+      "claimed": "0a9b971fde809432c0fd3f7a551fa4d3be235faaa1ddb772691ae35ff4107792"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 387,
+      "sha256": "6b01d0e2e31031ad6ed8e03e38378f85003f058d4b9ae7a03489d643b85d8fd8",
+      "claimed": "6b01d0e2e31031ad6ed8e03e38378f85003f058d4b9ae7a03489d643b85d8fd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 295680,
+      "sha256": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a",
+      "claimed": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\retro-sternal-anterior-mediastinal-cavity.sdfb",
+      "bytes": 246592,
+      "sha256": "82cd5b812cfc5f9566f9bb97b02748f8fab315891a63fbe9d8986963ccdb7e9b",
+      "claimed": "82cd5b812cfc5f9566f9bb97b02748f8fab315891a63fbe9d8986963ccdb7e9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\semantic-parity.json",
+      "bytes": 294055,
+      "sha256": "b30cd47053c26a0ea12c081042850166ea14c4ee0381a0506db41c4cef7a77b8",
+      "claimed": "b30cd47053c26a0ea12c081042850166ea14c4ee0381a0506db41c4cef7a77b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\source-register.json",
+      "bytes": 3001,
+      "sha256": "d633c9d07df98575ab8103011d2ac39f7cc58a62173bb35f43de5ba21c781c22",
+      "claimed": "d633c9d07df98575ab8103011d2ac39f7cc58a62173bb35f43de5ba21c781c22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\species.md",
+      "bytes": 1469,
+      "sha256": "212052fefa4f06742985a617a6a1db99ca585a751cfc4e85cf19eec010a8ec16",
+      "claimed": "212052fefa4f06742985a617a6a1db99ca585a751cfc4e85cf19eec010a8ec16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\authoring\\author.py",
+      "bytes": 13370,
+      "sha256": "ae469dfbb51cf1ee6bfe4e6589baa781acfc09b6da14642dd6a5a34e155d91e8",
+      "claimed": "ae469dfbb51cf1ee6bfe4e6589baa781acfc09b6da14642dd6a5a34e155d91e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\authoring\\complete.py",
+      "bytes": 14653,
+      "sha256": "59d26bfc49912087465b8372c7cd392a1ae4eca23271db1289805df5bb5232b4",
+      "claimed": "59d26bfc49912087465b8372c7cd392a1ae4eca23271db1289805df5bb5232b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\authoring\\joint.vibe",
+      "bytes": 99449,
+      "sha256": "1cb253645863e69e7cb773ac970c20a46e723db9b4743a3c318e735b62efebb4",
+      "claimed": "1cb253645863e69e7cb773ac970c20a46e723db9b4743a3c318e735b62efebb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\authoring\\retrosternal.vibe",
+      "bytes": 74003,
+      "sha256": "de65242d2e3996d0bd793f3e4b2b2c50bf6f9571373b235e2bc4b91ca8ffa257",
+      "claimed": "de65242d2e3996d0bd793f3e4b2b2c50bf6f9571373b235e2bc4b91ca8ffa257"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\authoring\\semantics.py",
+      "bytes": 9036,
+      "sha256": "1d14e5efe136c6c567e3b14db7c10d42bc9635fa5364fe0adee03c362a4193a9",
+      "claimed": "1d14e5efe136c6c567e3b14db7c10d42bc9635fa5364fe0adee03c362a4193a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\authoring\\whole.vibe",
+      "bytes": 481046,
+      "sha256": "d4afcbe059d21a10f9a7ecd903bc5a9666f909a22b467b69384a3db47c8fec27",
+      "claimed": "d4afcbe059d21a10f9a7ecd903bc5a9666f909a22b467b69384a3db47c8fec27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 596,
+      "sha256": "181bf751dc1e96860aef05df3bd9941ab42333b7746f85f5366f21ac0d360082",
+      "claimed": "181bf751dc1e96860aef05df3bd9941ab42333b7746f85f5366f21ac0d360082"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\sections\\axial-prevascular-compartment-registered-companion.json",
+      "bytes": 974,
+      "sha256": "dfa48995f492b78962a8e34e599227672cf4e3cba4eb3e07e23ea5eb84c1b47c",
+      "claimed": "dfa48995f492b78962a8e34e599227672cf4e3cba4eb3e07e23ea5eb84c1b47c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\sections\\axial-sternocostal-articulation.json",
+      "bytes": 958,
+      "sha256": "54ca98c070fc86f6153b684dadf2f5dd00a14cb92808cd1eeb2cf12431ac5a15",
+      "claimed": "54ca98c070fc86f6153b684dadf2f5dd00a14cb92808cd1eeb2cf12431ac5a15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\sections\\coronal-sternocostal-arches.json",
+      "bytes": 960,
+      "sha256": "08df6258d56fd3631653cc24a297c9fcbef96a4d49cffe558fa20d707cc3903f",
+      "claimed": "08df6258d56fd3631653cc24a297c9fcbef96a4d49cffe558fa20d707cc3903f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\sections\\midsagittal-manubriosternal-angle.json",
+      "bytes": 953,
+      "sha256": "5423ba4395dc104bb0347b26ce6a105cf2e8ddf190696f87a2a4ad8c6ae04694",
+      "claimed": "5423ba4395dc104bb0347b26ce6a105cf2e8ddf190696f87a2a4ad8c6ae04694"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\export\\sections\\sagittal-third-sternocostal-synovial-cleft-companion.json",
+      "bytes": 1274,
+      "sha256": "937acee15d6fabd0c8876bc15326f66a06c823083f1e0e1b91127af89d94256f",
+      "claimed": "937acee15d6fabd0c8876bc15326f66a06c823083f1e0e1b91127af89d94256f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-retrosternal\\front-view-assumed.png",
+      "bytes": 273945,
+      "sha256": "7babd407a812b72beb2f83cac8d423d2174be44d270de86797b169309cff7e76",
+      "claimed": "7babd407a812b72beb2f83cac8d423d2174be44d270de86797b169309cff7e76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-retrosternal\\index.html",
+      "bytes": 985161,
+      "sha256": "4b8e4be173edfc9d6d4ab01e2241c307148b102b49056a952694933fbbeb3d98",
+      "claimed": "4b8e4be173edfc9d6d4ab01e2241c307148b102b49056a952694933fbbeb3d98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-retrosternal\\review-receipt.json",
+      "bytes": 3705,
+      "sha256": "3becaf1f07f1b123c7b1e801a5de6131c12be3e5b3242ac55f9f62820e5e7792",
+      "claimed": "3becaf1f07f1b123c7b1e801a5de6131c12be3e5b3242ac55f9f62820e5e7792"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-retrosternal\\side-view-assumed.png",
+      "bytes": 164326,
+      "sha256": "0f76a9582702af36b8ab02621ec9f5f47635d4ec6b9d661d6fbbc698d3dcf6f8",
+      "claimed": "0f76a9582702af36b8ab02621ec9f5f47635d4ec6b9d661d6fbbc698d3dcf6f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-retrosternal\\three-quarter-view-assumed.png",
+      "bytes": 283666,
+      "sha256": "101d6c8ce7cc617facff48d7095249f704010746734303fc44a58519534fa40f",
+      "claimed": "101d6c8ce7cc617facff48d7095249f704010746734303fc44a58519534fa40f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-joint\\front-view-assumed.png",
+      "bytes": 173706,
+      "sha256": "4a6c0e70f9ff31e8f43ec66c699976840e0ff835d2362bde831cb031296e57ec",
+      "claimed": "4a6c0e70f9ff31e8f43ec66c699976840e0ff835d2362bde831cb031296e57ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-joint\\index.html",
+      "bytes": 775017,
+      "sha256": "baa79fc32b99877eea6fe1d6657249cf9d06db058422f88af8642a88d5ab80de",
+      "claimed": "baa79fc32b99877eea6fe1d6657249cf9d06db058422f88af8642a88d5ab80de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-joint\\review-receipt.json",
+      "bytes": 3763,
+      "sha256": "691adef0ba2d7f4ec879749a2f13d96ca9b2d2c36af794e2333d73bab61e84db",
+      "claimed": "691adef0ba2d7f4ec879749a2f13d96ca9b2d2c36af794e2333d73bab61e84db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-joint\\side-view-assumed.png",
+      "bytes": 208953,
+      "sha256": "a2c1bf817e969c3475b4d6d69316e3c6c53eb45e3a17a461cc1bfb15f12ef43e",
+      "claimed": "a2c1bf817e969c3475b4d6d69316e3c6c53eb45e3a17a461cc1bfb15f12ef43e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\supplementary-joint\\three-quarter-view-assumed.png",
+      "bytes": 181643,
+      "sha256": "ff1588970eec77fa04926eb7071f315494b52aac19c06b9cbdf264419a0cb8bb",
+      "claimed": "ff1588970eec77fa04926eb7071f315494b52aac19c06b9cbdf264419a0cb8bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\field-retrosternal\\source.vibe",
+      "bytes": 62608,
+      "sha256": "8e7ffa458ce9755db936e3798df6c499358296a6451c9ce73f5285497d21bf23",
+      "claimed": "8e7ffa458ce9755db936e3798df6c499358296a6451c9ce73f5285497d21bf23"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-joint\\source-leaf.hmc",
+      "bytes": 575497,
+      "sha256": "038af7c8ab322ec7df101d278fbf289475495dc409612efc9fc0b33e0d2c697c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-retrosternal\\source-leaf.hmc",
+      "bytes": 645159,
+      "sha256": "f90a92f15a09fd95449f3e228072f07e8ab261dff2fac7aa91b9e9d28d49945a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-whole\\source-leaf.hmc",
+      "bytes": 1264523,
+      "sha256": "4af573dbb0e1ebde05a9b5c0b68e756b0e444ab25088fdeac1efd045e48a6ffb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\geometry\\source-leaf.hmc",
+      "bytes": 810536,
+      "sha256": "d7ad7a436873223ef15722e97dbb6454edfcce12d003bb5ce1342c7370f25de2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-f\\geometry\\source-leaf.hmc",
+      "bytes": 826921,
+      "sha256": "67bee0b3adddbce97d0c7170a9644fd73bc0096871bfa1f92f61f72082795725"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-joint\\source-leaf.hmc",
+      "bytes": 575497,
+      "sha256": "038af7c8ab322ec7df101d278fbf289475495dc409612efc9fc0b33e0d2c697c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-retrosternal\\source-leaf.hmc",
+      "bytes": 645142,
+      "sha256": "c0cffc357e4c0d32612d3009d32528c1772c4477eb5219f1f3974fc53559e94a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-whole\\source-leaf.hmc",
+      "bytes": 2087816,
+      "sha256": "4b969bfe51d003a5e958c1d8d94da61c7dde6361ed684cd0b6aeb6d80d56733a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\geometry\\source-leaf.hmc",
+      "bytes": 1650219,
+      "sha256": "b897175ab6039ce3b0be9d11f0edba69ce573b870f7f805a675d03a8e801d685"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\field-joint\\source-leaf.hmc",
+      "bytes": 575497,
+      "sha256": "038af7c8ab322ec7df101d278fbf289475495dc409612efc9fc0b33e0d2c697c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\field-retrosternal\\source-leaf.hmc",
+      "bytes": 645142,
+      "sha256": "c0cffc357e4c0d32612d3009d32528c1772c4477eb5219f1f3974fc53559e94a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\geometry\\source-leaf.hmc",
+      "bytes": 1650223,
+      "sha256": "e78a1d2e63ae2bc77437f2f4d82899d96cce58ee71fe98a11cf7a952c8ff61f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\field-joint\\source-leaf.hmc",
+      "bytes": 575497,
+      "sha256": "038af7c8ab322ec7df101d278fbf289475495dc409612efc9fc0b33e0d2c697c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\field-retrosternal\\source-leaf.hmc",
+      "bytes": 645155,
+      "sha256": "66ea5ee6c6ab876aa87362afcdf88970edd0f9fe70fbe3d98d94ee96df122d11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\geometry\\source-leaf.hmc",
+      "bytes": 1650217,
+      "sha256": "56dae02cfa1477d7c50ba48291b5f948b50f94a13f014ad25d6fa668b4beb74b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-b\\field-joint\\source-leaf.hmc",
+      "bytes": 575497,
+      "sha256": "038af7c8ab322ec7df101d278fbf289475495dc409612efc9fc0b33e0d2c697c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-b\\field-retrosternal\\source-leaf.hmc",
+      "bytes": 645155,
+      "sha256": "66ea5ee6c6ab876aa87362afcdf88970edd0f9fe70fbe3d98d94ee96df122d11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\field-joint\\source-leaf.hmc",
+      "bytes": 575497,
+      "sha256": "038af7c8ab322ec7df101d278fbf289475495dc409612efc9fc0b33e0d2c697c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\field-retrosternal\\source-leaf.hmc",
+      "bytes": 616483,
+      "sha256": "d2bda04cfae1dda837ff93c4193c9b09c8514dd2e89abd6e9aed7a07f757e823"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\geometry\\source-leaf.hmc",
+      "bytes": 1617456,
+      "sha256": "1e850735cc037732f3f5788621e64a81ae42ff01de038a5085510d18f1f29b27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\geometry\\export\\joint.10d",
+      "bytes": 49984,
+      "sha256": "ba58b623d5e4c1da91311c1aa83424a6a876d69a97d34597f9d5e48bbc3b2fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\geometry\\export\\retrosternal.10d",
+      "bytes": 48448,
+      "sha256": "93ff48d17994d32f121c8e8e4e7a0e78019dc31203161b3ceb0fcb4be63bd25e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\geometry\\export\\whole.10d",
+      "bytes": 214656,
+      "sha256": "39a13876958f65741f86fd772d3b6f34155888ee4d05b349e7829c62f046e78e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-whole\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+      "bytes": 487488,
+      "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-retrosternal\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 295680,
+      "sha256": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-joint\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-f\\geometry\\export\\joint.10d",
+      "bytes": 49984,
+      "sha256": "ba58b623d5e4c1da91311c1aa83424a6a876d69a97d34597f9d5e48bbc3b2fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-f\\geometry\\export\\retrosternal.10d",
+      "bytes": 48448,
+      "sha256": "93ff48d17994d32f121c8e8e4e7a0e78019dc31203161b3ceb0fcb4be63bd25e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-f\\geometry\\export\\whole.10d",
+      "bytes": 230336,
+      "sha256": "38c9bd94d5c32914b5f282311c5ed61768547f781593941b11d8d979b2a8bb07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\preflight\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+      "bytes": 748672,
+      "sha256": "9738c4944bec9b63a62f4071e2e5d334e74ea4cf9c00d909ac1198c9e437a7c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\preflight\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\preflight\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 297856,
+      "sha256": "114ebcd2d54b2e49941b7f27e50fdc4129effb04a5fbdfb60db2a5f8ac6fe733"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\geometry\\export\\joint.10d",
+      "bytes": 49984,
+      "sha256": "ba58b623d5e4c1da91311c1aa83424a6a876d69a97d34597f9d5e48bbc3b2fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\geometry\\export\\retrosternal.10d",
+      "bytes": 50624,
+      "sha256": "eef9b91c0258cd032e6dc1d704e9cecd9bf64f5fae98c3ea0b207ed0ba3a96f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\geometry\\export\\whole.10d",
+      "bytes": 480384,
+      "sha256": "c7da42c4c18488f4a70cc76356c9dacb639e5cfbe0642375f371d503fc0490c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-whole\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+      "bytes": 748672,
+      "sha256": "9738c4944bec9b63a62f4071e2e5d334e74ea4cf9c00d909ac1198c9e437a7c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-retrosternal\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 297856,
+      "sha256": "114ebcd2d54b2e49941b7f27e50fdc4129effb04a5fbdfb60db2a5f8ac6fe733"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-joint\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\geometry\\export\\joint.10d",
+      "bytes": 49984,
+      "sha256": "ba58b623d5e4c1da91311c1aa83424a6a876d69a97d34597f9d5e48bbc3b2fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\geometry\\export\\retrosternal.10d",
+      "bytes": 50624,
+      "sha256": "eef9b91c0258cd032e6dc1d704e9cecd9bf64f5fae98c3ea0b207ed0ba3a96f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\geometry\\export\\whole.10d",
+      "bytes": 481408,
+      "sha256": "e72ce13e2549232d84722d924e1f257748319fc338ff13688749f821852a7081"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\field-retrosternal\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 297856,
+      "sha256": "114ebcd2d54b2e49941b7f27e50fdc4129effb04a5fbdfb60db2a5f8ac6fe733"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-d\\field-joint\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\geometry\\export\\joint.10d",
+      "bytes": 49984,
+      "sha256": "ba58b623d5e4c1da91311c1aa83424a6a876d69a97d34597f9d5e48bbc3b2fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\geometry\\export\\retrosternal.10d",
+      "bytes": 50624,
+      "sha256": "4d1f3bbdb1766b93efeea2611d030a84394aeb3fb7110f9b9a567fbbd47aaced"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\geometry\\export\\whole.10d",
+      "bytes": 482432,
+      "sha256": "f5696e32cfbec6065d1b8f3a4cf7712ad8864b877dea6e46018f6456130bcdc9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\field-retrosternal\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 297856,
+      "sha256": "c9af970588d81ca1f2239b57b852afc00c9894a18348a43a34dbbeab196e7dc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-c\\field-joint\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-b\\field-retrosternal\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 297856,
+      "sha256": "c9af970588d81ca1f2239b57b852afc00c9894a18348a43a34dbbeab196e7dc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-b\\field-joint\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\geometry\\export\\joint.10d",
+      "bytes": 49984,
+      "sha256": "ba58b623d5e4c1da91311c1aa83424a6a876d69a97d34597f9d5e48bbc3b2fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\geometry\\export\\retrosternal.10d",
+      "bytes": 34688,
+      "sha256": "83dae2984269043caa281dc63ea099d72c723b991d699bdf22b677d7e14b9036"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\geometry\\export\\whole.10d",
+      "bytes": 456448,
+      "sha256": "044fcbd828c6f65d7d5d8ecab85b020b614f2747a66ef7ba5916ff9d73df0843"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\field-retrosternal\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 284224,
+      "sha256": "45b2239018979cb92babf3a020567e83466b2231f82fa7be936cb84fc6c4f2e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-a\\field-joint\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+      "bytes": 487488,
+      "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\export\\chondrosternal-synovial-cleft-lumen.10d",
+      "bytes": 253376,
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\export\\retro-sternal-anterior-mediastinal-cavity.10d",
+      "bytes": 295680,
+      "sha256": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\export\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.q42",
+      "bytes": 9428,
+      "sha256": "86c682a8ff2a027770f190beff0524f16b08293377e6eb7e61754ff1dab83130"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 9428,
+      "sha256": "29f0bba0163cfe648c4ef15432197cdada67b4e44f6957d67619e42e3f2e9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-whole\\export\\sections\\midsagittal-manubriosternal-angle.json",
+      "bytes": 953,
+      "sha256": "5423ba4395dc104bb0347b26ce6a105cf2e8ddf190696f87a2a4ad8c6ae04694"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\preflight\\export\\sections\\midsagittal-manubriosternal-angle.json",
+      "bytes": 953,
+      "sha256": "3ade9123f0199c079dff519a818d54198a9c9c13c9385aa80a495adbb65e15a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-whole\\export\\sections\\midsagittal-manubriosternal-angle.json",
+      "bytes": 953,
+      "sha256": "3ade9123f0199c079dff519a818d54198a9c9c13c9385aa80a495adbb65e15a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\export\\sections\\midsagittal-manubriosternal-angle.json",
+      "bytes": 953,
+      "sha256": "5423ba4395dc104bb0347b26ce6a105cf2e8ddf190696f87a2a4ad8c6ae04694"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-g\\field-whole\\export\\sections\\coronal-sternocostal-arches.json",
+      "bytes": 960,
+      "sha256": "08df6258d56fd3631653cc24a297c9fcbef96a4d49cffe558fa20d707cc3903f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\preflight\\export\\sections\\coronal-sternocostal-arches.json",
+      "bytes": 960,
+      "sha256": "fad0f08b39a9476a0a330da04a051f126d1b5c098de9fe60ef6055b29d0cadd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\native-e\\field-whole\\export\\sections\\coronal-sternocostal-arches.json",
+      "bytes": 960,
+      "sha256": "fad0f08b39a9476a0a330da04a051f126d1b5c098de9fe60ef6055b29d0cadd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\strict\\export\\sections\\coronal-sternocostal-arches.json",
+      "bytes": 960,
+      "sha256": "08df6258d56fd3631653cc24a297c9fcbef96a4d49cffe558fa20d707cc3903f"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

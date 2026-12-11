@@ -1,0 +1,2083 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "AX-STERNUM-CAGE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2",
+  "producer": "w73-p3-ax-sternum-costal-cage",
+  "candidateRun": "canonical",
+  "geometryAttempt": "native-g",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave73\\ax-sternum-costal-cage-r2\\canonical\\adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.hmc",
+  "candidateMember": "outputs/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+  "fieldMember": "outputs/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.sdfb",
+  "meshTriangleCount": 22448,
+  "reopenMatch": true,
+  "sections": [
+    {
+      "sectionKey": "coronal-sternocostal-arches",
+      "plane_abcd": [
+        0,
+        0,
+        1,
+        -0.0019
+      ],
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+        "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245",
+        "bytes": 487488
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/coronal-sternocostal-arches.json",
+        "sha256": "08df6258d56fd3631653cc24a297c9fcbef96a4d49cffe558fa20d707cc3903f",
+        "bytes": 960
+      },
+      "wall_triangles": 3660,
+      "lumen_triangles": 0,
+      "picks": [
+        {
+          "first_index": 0,
+          "index_count": 112443,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 0
+        },
+        {
+          "first_index": 112443,
+          "index_count": 10980,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 20,
+        "cavities": [
+          {
+            "centroidM": [
+              0.02511973339263117,
+              0.027099640515167677,
+              0.0019
+            ],
+            "areaMm2": 35.8460696641,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 35.8460696641
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03620530700951999,
+              -0.02095295454939352,
+              0.0019
+            ],
+            "areaMm2": 267.5285887694
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03925894639623727,
+              0.05663356936093502,
+              0.0019
+            ],
+            "areaMm2": 198.8234553844
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03435919705974047,
+              -0.04563680621356116,
+              0.0019
+            ],
+            "areaMm2": 253.54941466935
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.033872066676182526,
+              0.004053225220012284,
+              0.0019
+            ],
+            "areaMm2": 273.17714691585
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.042439367686428406,
+              0.08781918420381628,
+              0.0019
+            ],
+            "areaMm2": 116.565186225
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03067408299474439,
+              0.02745305666671207,
+              0.0019
+            ],
+            "areaMm2": 246.35849465525
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.025355329441949286,
+              -0.0664052093377007,
+              0.0019
+            ],
+            "areaMm2": 126.4072808977
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              1.238413382789431e-05,
+              0.08851301250660276,
+              0.0019
+            ],
+            "areaMm2": 1901.5685033851
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              1.8954360504234354e-07,
+              -0.011201763601252315,
+              0.0019
+            ],
+            "areaMm2": 4865.0714795331505
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -5.358994210869913e-06,
+              -0.08205304014641907,
+              0.0019
+            ],
+            "areaMm2": 335.19614541325
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -1.6219118305770118e-07,
+              -0.07067432922016337,
+              0.0019
+            ],
+            "areaMm2": 12.27174721535
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.025357548176859306,
+              -0.0664016605409944,
+              0.0019
+            ],
+            "areaMm2": 126.55914168445001
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.026038409620929074,
+              0.02707743854852776,
+              0.0019
+            ],
+            "areaMm2": 138.1387819069
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.033876280272665586,
+              0.004053550531425927,
+              0.0019
+            ],
+            "areaMm2": 273.27345992705
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.03436154704388372,
+              -0.045636035706528,
+              0.0019
+            ],
+            "areaMm2": 253.61209399240002
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.02511973339263117,
+              0.027099640515167677,
+              0.0019
+            ],
+            "areaMm2": 35.8460696641
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.036207432460056525,
+              -0.020952361097443785,
+              0.0019
+            ],
+            "areaMm2": 267.58796235535
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.03926566820343268,
+              0.05663430191044706,
+              0.0019
+            ],
+            "areaMm2": 199.08796666565001
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.04026282771091364,
+              0.027456496899357728,
+              0.0019
+            ],
+            "areaMm2": 207.52521604925002
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.042438563379119346,
+              0.08781811851925683,
+              0.0019
+            ],
+            "areaMm2": 117.440870617
+          }
+        ],
+        "netTissueAreaMm2": 10143.89686659775
+      },
+      "fullPrimaryContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 20,
+        "cavities": [
+          {
+            "centroidM": [
+              0.02511973339263117,
+              0.027099640515167677,
+              0.0019
+            ],
+            "areaMm2": 35.8460696641,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 35.8460696641
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03620530700951999,
+              -0.02095295454939352,
+              0.0019
+            ],
+            "areaMm2": 267.5285887694
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03925894639623727,
+              0.05663356936093502,
+              0.0019
+            ],
+            "areaMm2": 198.8234553844
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03435919705974047,
+              -0.04563680621356116,
+              0.0019
+            ],
+            "areaMm2": 253.54941466935
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.033872066676182526,
+              0.004053225220012284,
+              0.0019
+            ],
+            "areaMm2": 273.17714691585
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.042439367686428406,
+              0.08781918420381628,
+              0.0019
+            ],
+            "areaMm2": 116.565186225
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.03067408299474439,
+              0.02745305666671207,
+              0.0019
+            ],
+            "areaMm2": 246.35849465525
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.025355329441949286,
+              -0.0664052093377007,
+              0.0019
+            ],
+            "areaMm2": 126.4072808977
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              1.238413382789431e-05,
+              0.08851301250660276,
+              0.0019
+            ],
+            "areaMm2": 1901.5685033851
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              1.8954360504234354e-07,
+              -0.011201763601252315,
+              0.0019
+            ],
+            "areaMm2": 4865.0714795331505
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -5.358994210869913e-06,
+              -0.08205304014641907,
+              0.0019
+            ],
+            "areaMm2": 335.19614541325
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -1.6219118305770118e-07,
+              -0.07067432922016337,
+              0.0019
+            ],
+            "areaMm2": 12.27174721535
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.025357548176859306,
+              -0.0664016605409944,
+              0.0019
+            ],
+            "areaMm2": 126.55914168445001
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.026038409620929074,
+              0.02707743854852776,
+              0.0019
+            ],
+            "areaMm2": 138.1387819069
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.033876280272665586,
+              0.004053550531425927,
+              0.0019
+            ],
+            "areaMm2": 273.27345992705
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.03436154704388372,
+              -0.045636035706528,
+              0.0019
+            ],
+            "areaMm2": 253.61209399240002
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.02511973339263117,
+              0.027099640515167677,
+              0.0019
+            ],
+            "areaMm2": 35.8460696641
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.036207432460056525,
+              -0.020952361097443785,
+              0.0019
+            ],
+            "areaMm2": 267.58796235535
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.03926566820343268,
+              0.05663430191044706,
+              0.0019
+            ],
+            "areaMm2": 199.08796666565001
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.04026282771091364,
+              0.027456496899357728,
+              0.0019
+            ],
+            "areaMm2": 207.52521604925002
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.042438563379119346,
+              0.08781811851925683,
+              0.0019
+            ],
+            "areaMm2": 117.440870617
+          }
+        ],
+        "netTissueAreaMm2": 10143.89686659775
+      }
+    },
+    {
+      "sectionKey": "midsagittal-manubriosternal-angle",
+      "plane_abcd": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+        "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245",
+        "bytes": 487488
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/midsagittal-manubriosternal-angle.json",
+        "sha256": "5423ba4395dc104bb0347b26ce6a105cf2e8ddf190696f87a2a4ad8c6ae04694",
+        "bytes": 953
+      },
+      "wall_triangles": 2932,
+      "lumen_triangles": 0,
+      "picks": [
+        {
+          "first_index": 0,
+          "index_count": 66810,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 0
+        },
+        {
+          "first_index": 66810,
+          "index_count": 8796,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 5,
+        "cavities": [],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              -0.08625074980545347,
+              0.002205896550738449
+            ],
+            "areaMm2": 198.83688473855
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              -0.07064982137236911,
+              -0.0006510650522777277
+            ],
+            "areaMm2": 6.15648662615
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              -0.007023576053006749,
+              0.0034824432667431666
+            ],
+            "areaMm2": 1566.78042653915
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              0.054177189975231015,
+              0.010747833050112529
+            ],
+            "areaMm2": 12.845497850400001
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              0.08186401711462982,
+              0.009752529836512721
+            ],
+            "areaMm2": 896.62870213225
+          }
+        ],
+        "netTissueAreaMm2": 2681.2479978865003
+      },
+      "fullPrimaryContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 5,
+        "cavities": [],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              -0.08625074980545347,
+              0.002205896550738449
+            ],
+            "areaMm2": 198.83688473855
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              -0.07064982137236911,
+              -0.0006510650522777277
+            ],
+            "areaMm2": 6.15648662615
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              -0.007023576053006749,
+              0.0034824432667431666
+            ],
+            "areaMm2": 1566.78042653915
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              0.054177189975231015,
+              0.010747833050112529
+            ],
+            "areaMm2": 12.845497850400001
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0,
+              0.08186401711462982,
+              0.009752529836512721
+            ],
+            "areaMm2": 896.62870213225
+          }
+        ],
+        "netTissueAreaMm2": 2681.2479978865003
+      }
+    },
+    {
+      "sectionKey": "axial-sternocostal-articulation",
+      "plane_abcd": [
+        0,
+        1,
+        0,
+        -0.027
+      ],
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+        "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245",
+        "bytes": 487488
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/axial-sternocostal-articulation.json",
+        "sha256": "54ca98c070fc86f6153b684dadf2f5dd00a14cb92808cd1eeb2cf12431ac5a15",
+        "bytes": 958
+      },
+      "wall_triangles": 1680,
+      "lumen_triangles": 0,
+      "picks": [
+        {
+          "first_index": 0,
+          "index_count": 108318,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 0
+        },
+        {
+          "first_index": 108318,
+          "index_count": 5040,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 5,
+        "cavities": [
+          {
+            "centroidM": [
+              0.025119697402400547,
+              0.027,
+              0.0024954050867113534
+            ],
+            "areaMm2": 30.4425286122,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 30.4425286122
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.053018369497786086,
+              0.027,
+              -0.007646063344840815
+            ],
+            "areaMm2": 559.15584332235
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              4.353471937447741e-10,
+              0.027,
+              0.0049217643234884005
+            ],
+            "areaMm2": 429.17259619465
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0260241159368855,
+              0.027,
+              0.0023663531940063967
+            ],
+            "areaMm2": 117.75364008235
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.025119697402400547,
+              0.027,
+              0.0024954050867113534
+            ],
+            "areaMm2": 30.4425286122
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.05907125465920615,
+              0.027,
+              -0.007761600457429007
+            ],
+            "areaMm2": 480.91281932830003
+          }
+        ],
+        "netTissueAreaMm2": 1556.5523703154502
+      },
+      "fullPrimaryContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 5,
+        "cavities": [
+          {
+            "centroidM": [
+              0.025119697402400547,
+              0.027,
+              0.0024954050867113534
+            ],
+            "areaMm2": 30.4425286122,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 30.4425286122
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.053018369497786086,
+              0.027,
+              -0.007646063344840815
+            ],
+            "areaMm2": 559.15584332235
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              4.353471937447741e-10,
+              0.027,
+              0.0049217643234884005
+            ],
+            "areaMm2": 429.17259619465
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0260241159368855,
+              0.027,
+              0.0023663531940063967
+            ],
+            "areaMm2": 117.75364008235
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.025119697402400547,
+              0.027,
+              0.0024954050867113534
+            ],
+            "areaMm2": 30.4425286122
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.05907125465920615,
+              0.027,
+              -0.007761600457429007
+            ],
+            "areaMm2": 480.91281932830003
+          }
+        ],
+        "netTissueAreaMm2": 1556.5523703154502
+      }
+    },
+    {
+      "sectionKey": "sagittal-third-sternocostal-synovial-cleft-companion",
+      "plane_abcd": [
+        1,
+        0,
+        0,
+        -0.0249
+      ],
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/chondrosternal-synovial-cleft-lumen.10d",
+        "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7",
+        "bytes": 253376
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/sagittal-third-sternocostal-synovial-cleft-companion.json",
+        "sha256": "937acee15d6fabd0c8876bc15326f66a06c823083f1e0e1b91127af89d94256f",
+        "bytes": 1274
+      },
+      "wall_triangles": 3822,
+      "lumen_triangles": 3320,
+      "picks": [
+        {
+          "first_index": 0,
+          "index_count": 62568,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 0
+        },
+        {
+          "first_index": 62568,
+          "index_count": 11466,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#bone-cartilage-capsule",
+          "semantic_id_hex": "02b2871fce104b33",
+          "surface_region": 1
+        },
+        {
+          "first_index": 74034,
+          "index_count": 9960,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#chondrosternal-synovial-cleft-lumen",
+          "semantic_id_hex": "0a5acb575de2ecc9",
+          "surface_region": 2
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.0249,
+              0.027099983428241683,
+              0.002481279594536765
+            ],
+            "areaMm2": 68.74393377545,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 68.74393377545
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              0.026984401331233282,
+              0.0025150702305013575
+            ],
+            "areaMm2": 139.53251704835
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.0249,
+              0.027099983428241683,
+              0.002481279594536765
+            ],
+            "areaMm2": 68.74393377545
+          }
+        ],
+        "netTissueAreaMm2": 70.7885832729
+      },
+      "fullPrimaryContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 9,
+        "cavities": [
+          {
+            "centroidM": [
+              0.0249,
+              0.02710043390669237,
+              0.0024813688829916757
+            ],
+            "areaMm2": 68.75388373525,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 68.75388373525
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              -0.06640195922393444,
+              -0.0012929624017856381
+            ],
+            "areaMm2": 84.8594890363
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              -0.04515318655171625,
+              0.0009548398150874627
+            ],
+            "areaMm2": 63.2423691453
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              -0.029044841330307016,
+              0.0021972792426240267
+            ],
+            "areaMm2": 1.0485497214500001
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              -0.020960403446966158,
+              0.002004941324921142
+            ],
+            "areaMm2": 52.1247441881
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              0.004067043129437523,
+              0.001959934352099946
+            ],
+            "areaMm2": 62.87700792295
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              0.026983901902480442,
+              0.0025153592063065786
+            ],
+            "areaMm2": 139.52069750675
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.0249,
+              0.02710043390669237,
+              0.0024813688829916757
+            ],
+            "areaMm2": 68.75388373525
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              0.054047632830289474,
+              0.006044067849830454
+            ],
+            "areaMm2": 54.8791346372
+          },
+          {
+            "depth": 0,
+            "centroidM": [
+              0.0249,
+              0.09005354182962616,
+              0.009182285079513929
+            ],
+            "areaMm2": 596.3138605236501
+          }
+        ],
+        "netTissueAreaMm2": 986.1119689464501
+      }
+    },
+    {
+      "sectionKey": "axial-prevascular-compartment-registered-companion",
+      "plane_abcd": [
+        0,
+        1,
+        0,
+        0.0128
+      ],
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/retro-sternal-anterior-mediastinal-cavity.10d",
+        "sha256": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a",
+        "bytes": 295680
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/axial-prevascular-compartment-registered-companion.json",
+        "sha256": "dfa48995f492b78962a8e34e599227672cf4e3cba4eb3e07e23ea5eb84c1b47c",
+        "bytes": 974
+      },
+      "wall_triangles": 4432,
+      "lumen_triangles": 0,
+      "picks": [
+        {
+          "first_index": 0,
+          "index_count": 40767,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#prevascular-registered-boundary",
+          "semantic_id_hex": "057c54ad250fbcdc",
+          "surface_region": 0
+        },
+        {
+          "first_index": 40767,
+          "index_count": 13296,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#prevascular-registered-boundary",
+          "semantic_id_hex": "057c54ad250fbcdc",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 1,
+        "cavities": [],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -3.7425069028435216e-07,
+              -0.0128,
+              0.002903777879317601
+            ],
+            "areaMm2": 540.6067216426001
+          }
+        ],
+        "netTissueAreaMm2": 540.6067216426001
+      },
+      "fullPrimaryContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 1,
+        "cavities": [],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -3.749050310669863e-07,
+              -0.0128,
+              0.002903834135503665
+            ],
+            "areaMm2": 540.6052701354
+          }
+        ],
+        "netTissueAreaMm2": 540.6052701354
+      }
+    }
+  ],
+  "scope": "Adult anterior thoracic sternum, bilateral costal cartilages 1–10 and interchondral contacts, with a representative right third sternocostal synovial cleft and a measured naturally open retrosternal region.",
+  "openScope": "Scope is an adult synthetic anterior wall. Bony ribs and visceral mediastinal tissues are outside this chart. The retrosternal region remains open and its ordinary lumen triangle gate is intentionally unmet under the user-approved open-anatomy rule. The right third cleft models an enlarged teaching interval. The second intra-articular ligament, real respiratory mechanics and qualified clinical review remain open.",
+  "openTargetEvidence": {
+    "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#retro-sternal-anterior-mediastinal-cavity",
+    "decision": "accepted-open-target",
+    "reason": "Anatomical posterior sternal wall followed by physically open specimen space",
+    "failedLumenGate": {
+      "actual": 0,
+      "usualFloor": 350
+    },
+    "registeredSource": {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/retro-sternal-anterior-mediastinal-cavity.10d",
+      "sha256": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a",
+      "bytes": 295680
+    },
+    "mainSource": {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+      "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245",
+      "bytes": 487488
+    },
+    "sourceMember": "outputs/retro-sternal-anterior-mediastinal-cavity.10d",
+    "sourceSha256": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a",
+    "wallIri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2:r2#prevascular-registered-boundary",
+    "seedMetres": [
+      0.0,
+      -0.0128,
+      -0.0065
+    ],
+    "descriptor": {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/axial-prevascular-compartment-registered-companion.json",
+      "sha256": "dfa48995f492b78962a8e34e599227672cf4e3cba4eb3e07e23ea5eb84c1b47c",
+      "bytes": 974
+    },
+    "descriptorMember": "outputs/sections/axial-prevascular-compartment-registered-companion.json",
+    "cortexDepths": {
+      "registeredZM": [
+        -0.00326762,
+        0.0093321
+      ],
+      "primaryZM": [
+        -0.00326776,
+        0.00933259
+      ],
+      "clearanceFromPosteriorCortexM": 0.0032323799999999995
+    },
+    "registeredRoute": {
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/retro-sternal-anterior-mediastinal-cavity.sdfb",
+        "sha256": "82cd5b812cfc5f9566f9bb97b02748f8fab315891a63fbe9d8986963ccdb7e9b",
+        "bytes": 246592
+      },
+      "lowerGridFaceZM": -0.008549999445676804,
+      "path": [
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.0065
+          ],
+          "signedM": 0.003234229768305922
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.00660149997228384
+          ],
+          "signedM": 0.0033356687136810842
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.00670299994456768
+          ],
+          "signedM": 0.003437194056426169
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.00680449991685152
+          ],
+          "signedM": 0.003538719399171253
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.00690599988913536
+          ],
+          "signedM": 0.003640244741916337
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007007499861419201
+          ],
+          "signedM": 0.0037417700846614213
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007108999833703041
+          ],
+          "signedM": 0.003843295427406505
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007210499805986881
+          ],
+          "signedM": 0.00394482077015159
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007311999778270722
+          ],
+          "signedM": 0.00404628776628687
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007413499750554562
+          ],
+          "signedM": 0.0041477216447592105
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007514999722838402
+          ],
+          "signedM": 0.004249155523231551
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007616499695122242
+          ],
+          "signedM": 0.0043505894017038926
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007717999667406082
+          ],
+          "signedM": 0.004452023280176232
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007819499639689923
+          ],
+          "signedM": 0.004553457158648575
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.007920999611973763
+          ],
+          "signedM": 0.004654911199164958
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.008022499584257603
+          ],
+          "signedM": 0.004756436541910042
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.008123999556541443
+          ],
+          "signedM": 0.004857961884655126
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.008225499528825283
+          ],
+          "signedM": 0.00495948615772515
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.008326999501109125
+          ],
+          "signedM": 0.005060920036197493
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.008428499473392964
+          ],
+          "signedM": 0.0051623539146698335
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.008529999445676804
+          ],
+          "signedM": 0.005263787793142173
+        }
+      ],
+      "endDistanceToExteriorFaceM": 1.9999999999999185e-05,
+      "nativeGraphRoute": {
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/retro-sternal-anterior-mediastinal-cavity.sdfb",
+          "sha256": "82cd5b812cfc5f9566f9bb97b02748f8fab315891a63fbe9d8986963ccdb7e9b",
+          "bytes": 246592
+        },
+        "dimensions": [
+          48,
+          48,
+          48
+        ],
+        "refinement": 0,
+        "corridorRadiusM": 0.01,
+        "minimumPositiveM": 0.003329294986997411,
+        "nativeVertexCount": 4,
+        "neighborCount": 14,
+        "waypointsM": [
+          [
+            0.0,
+            -0.0128,
+            -0.0065
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.007007499861419201
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.007514999722838402
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.008022499584257603
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.008529999445676804
+          ]
+        ],
+        "snappedEndM": [
+          -0.0007936167530715466,
+          -0.01283373311161995,
+          -0.008549999445676804
+        ],
+        "nativePath": [
+          [
+            23,
+            20,
+            3
+          ],
+          [
+            23,
+            20,
+            2
+          ],
+          [
+            23,
+            20,
+            1
+          ],
+          [
+            23,
+            20,
+            0
+          ]
+        ]
+      }
+    },
+    "primaryRoute": {
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.sdfb",
+        "sha256": "cc7db4fa3d8c27de3427ebc062140691cdf8e25f0130b1fed4c4cbe8f5aa7fa6",
+        "bytes": 261568
+      },
+      "lowerGridFaceZM": -0.07010526955127716,
+      "path": [
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.0065
+          ],
+          "signedM": 0.0032410501260539066
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.009679263477563857
+          ],
+          "signedM": 0.006419688687143022
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.012858526955127715
+          ],
+          "signedM": 0.009598261804402597
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.016037790432691573
+          ],
+          "signedM": 0.012776742419690974
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.019217053910255428
+          ],
+          "signedM": 0.015954936846091883
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.022396317387819286
+          ],
+          "signedM": 0.01913350996335147
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.025575580865383144
+          ],
+          "signedM": 0.02172005238776617
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.028754844342947002
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.03193410782051086
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.03511337129807472
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.03829263477563857
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.04147189825320243
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.04465116173076629
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.04783042520833015
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.051009688685894006
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.05418895216345786
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.057368215641021715
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.06054747911858557
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.06372674259614944
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.06690600607371329
+          ],
+          "signedM": 0.021872769343872278
+        },
+        {
+          "xyzM": [
+            0.0,
+            -0.0128,
+            -0.07008526955127715
+          ],
+          "signedM": 0.02187276934387228
+        }
+      ],
+      "endDistanceToExteriorFaceM": 2.0000000000006124e-05,
+      "nativeGraphRoute": {
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.sdfb",
+          "sha256": "cc7db4fa3d8c27de3427ebc062140691cdf8e25f0130b1fed4c4cbe8f5aa7fa6",
+          "bytes": 261568
+        },
+        "dimensions": [
+          56,
+          56,
+          56
+        ],
+        "refinement": 0,
+        "corridorRadiusM": 0.01,
+        "minimumPositiveM": 0.0031760807073624164,
+        "nativeVertexCount": 39,
+        "neighborCount": 14,
+        "waypointsM": [
+          [
+            0.0,
+            -0.0128,
+            -0.0065
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.022396317387819286
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.03829263477563857
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.05418895216345786
+          ],
+          [
+            0.0,
+            -0.0128,
+            -0.07008526955127715
+          ]
+        ],
+        "snappedEndM": [
+          -0.002734093926846981,
+          -0.012312429491430521,
+          -0.07010526955127716
+        ],
+        "nativePath": [
+          [
+            27,
+            29,
+            38
+          ],
+          [
+            27,
+            29,
+            37
+          ],
+          [
+            27,
+            29,
+            36
+          ],
+          [
+            27,
+            29,
+            35
+          ],
+          [
+            27,
+            29,
+            34
+          ],
+          [
+            27,
+            29,
+            33
+          ],
+          [
+            27,
+            29,
+            32
+          ],
+          [
+            27,
+            29,
+            31
+          ],
+          [
+            27,
+            29,
+            30
+          ],
+          [
+            27,
+            29,
+            29
+          ],
+          [
+            27,
+            29,
+            28
+          ],
+          [
+            27,
+            29,
+            27
+          ],
+          [
+            27,
+            29,
+            26
+          ],
+          [
+            27,
+            29,
+            25
+          ],
+          [
+            27,
+            29,
+            24
+          ],
+          [
+            27,
+            29,
+            23
+          ],
+          [
+            27,
+            29,
+            22
+          ],
+          [
+            27,
+            29,
+            21
+          ],
+          [
+            27,
+            29,
+            20
+          ],
+          [
+            27,
+            29,
+            19
+          ],
+          [
+            27,
+            29,
+            18
+          ],
+          [
+            27,
+            29,
+            17
+          ],
+          [
+            27,
+            29,
+            16
+          ],
+          [
+            27,
+            29,
+            15
+          ],
+          [
+            27,
+            29,
+            14
+          ],
+          [
+            27,
+            29,
+            13
+          ],
+          [
+            27,
+            29,
+            12
+          ],
+          [
+            27,
+            29,
+            11
+          ],
+          [
+            27,
+            29,
+            10
+          ],
+          [
+            27,
+            29,
+            9
+          ],
+          [
+            27,
+            29,
+            8
+          ],
+          [
+            27,
+            29,
+            7
+          ],
+          [
+            27,
+            29,
+            6
+          ],
+          [
+            27,
+            29,
+            5
+          ],
+          [
+            27,
+            29,
+            4
+          ],
+          [
+            27,
+            29,
+            3
+          ],
+          [
+            27,
+            29,
+            2
+          ],
+          [
+            27,
+            29,
+            1
+          ],
+          [
+            27,
+            29,
+            0
+          ]
+        ]
+      }
+    },
+    "anteriorBoundaryContour": {
+      "openVertices": 0,
+      "wallAndCavityContourCount": 1,
+      "cavities": [],
+      "contoursWithNesting": [
+        {
+          "depth": 0,
+          "centroidM": [
+            -3.7425069028435216e-07,
+            -0.0128,
+            0.002903777879317601
+          ],
+          "areaMm2": 540.6067216426001
+        }
+      ],
+      "netTissueAreaMm2": 540.6067216426001
+    }
+  },
+  "rejectedPreliminarySpace": {
+    "candidate": {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/native-a/field-retrosternal/source.vibe",
+      "sha256": "8e7ffa458ce9755db936e3798df6c499358296a6451c9ce73f5285497d21bf23",
+      "bytes": 62608
+    },
+    "reason": "Rejected artificial landmark sleeve; adopted real open posterior sternal space."
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.10d",
+      "sha256": "7dd245459475d6fcf902c6b832b965cd220fc4c42bfc4d2089b2a6e533a82245",
+      "bytes": 487488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.sdfb",
+      "sha256": "cc7db4fa3d8c27de3427ebc062140691cdf8e25f0130b1fed4c4cbe8f5aa7fa6",
+      "bytes": 261568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.hmc",
+      "sha256": "c4bd8a6238f8636662e077ae0d2ad696d2d896ef615205ca34ed82065284154c",
+      "bytes": 5786707
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.q42",
+      "sha256": "86c682a8ff2a027770f190beff0524f16b08293377e6eb7e61754ff1dab83130",
+      "bytes": 9428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/element.q42",
+      "sha256": "29f0bba0163cfe648c4ef15432197cdada67b4e44f6957d67619e42e3f2e9311",
+      "bytes": 9428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "f40abf8e3792516ce88d7dcdeabb03e7e6de9ad92e4463c5825cc863421e077c",
+      "bytes": 399003
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "da63c9ff82e5363f0ca7eacc20cf0d086cf8b214725c3e6bec840b226317e7b4",
+      "bytes": 288917
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "b52da399c4eb64aa065b3ae9295f5e74cb7f14c9e051028041adbb66fcb1da02",
+      "bytes": 459315
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/geometry-qualification.json",
+      "sha256": "5620d127b7eee89ef5f71d371f283e2059933ac14b6da234d50d68e57a9ab5f4",
+      "bytes": 69446
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/model-validation.json",
+      "sha256": "28e2e6022240cf0cd3c969475f41bb5ff552f35eebb584b7f891405e23563ead",
+      "bytes": 7667
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/parameter-ledger.json",
+      "sha256": "bef18788a7fbe259a854aeb5655d21f67415c0c4345b4ccf62cfce112025d389",
+      "bytes": 2699
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/semantic-parity.json",
+      "sha256": "b30cd47053c26a0ea12c081042850166ea14c4ee0381a0506db41c4cef7a77b8",
+      "bytes": 294055
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/source-register.json",
+      "sha256": "d633c9d07df98575ab8103011d2ac39f7cc58a62173bb35f43de5ba21c781c22",
+      "bytes": 3001
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/hmc-member-evidence.json",
+      "sha256": "5abcf33ff91457fc36ec941bbd9e1746aa51334b07f5f9a8d5fed68359fa27ba",
+      "bytes": 3543
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/verify-native.json",
+      "sha256": "19690350a09c80d7a2937214b8f327ba088fb4fbd9523ffe7a96e4e5ac1c372d",
+      "bytes": 2167
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/preview/review-receipt.json",
+      "sha256": "b2586a7ef841ca2bacb36667082585abc5a91b1d88b483196a715611a982baea",
+      "bytes": 3932
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/native-view-observations.json",
+      "sha256": "16b9d50ea1682224459adcb18ca5f566476cb93268f981a830848ff6abaeaac5",
+      "bytes": 1442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/selection.json",
+      "sha256": "dd831e7e9e7d13d752d15be44d00b9fcec0546ecaf87f06c73b02d8a1608f7e9",
+      "bytes": 6576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/strict/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.hmc",
+      "sha256": "c4bd8a6238f8636662e077ae0d2ad696d2d896ef615205ca34ed82065284154c",
+      "bytes": 5786707
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/handoff.py",
+      "sha256": "50b50e6ce8e410dc1ed7c6a51d7cd32461dea0f51acf22718c6536c906796c51",
+      "bytes": 3866
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/author.py",
+      "sha256": "ae469dfbb51cf1ee6bfe4e6589baa781acfc09b6da14642dd6a5a34e155d91e8",
+      "bytes": 13370
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/semantics.py",
+      "sha256": "1d14e5efe136c6c567e3b14db7c10d42bc9635fa5364fe0adee03c362a4193a9",
+      "bytes": 9036
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/complete.py",
+      "sha256": "59d26bfc49912087465b8372c7cd392a1ae4eca23271db1289805df5bb5232b4",
+      "bytes": 14653
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/source.vibe",
+      "sha256": "d4afcbe059d21a10f9a7ecd903bc5a9666f909a22b467b69384a3db47c8fec27",
+      "bytes": 481046
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/repack.vibe",
+      "sha256": "8063b11a01e2da58d37b506816fc44d6845d2a8151a1187f10f04f64b4e84f3c",
+      "bytes": 2246
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/adult-sternum-manubrium-body-xiphoid-and-bilateral-chondrosternal-costal-cartilage-cage-skl2.q42",
+      "sha256": "86c682a8ff2a027770f190beff0524f16b08293377e6eb7e61754ff1dab83130",
+      "bytes": 9428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/chondrosternal-synovial-cleft-lumen.10d",
+      "sha256": "860cf37ee93c07968e096116ea537ddad7fdb74037a0ae109ebf310606781da7",
+      "bytes": 253376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/chondrosternal-synovial-cleft-lumen.sdfb",
+      "sha256": "408e734b17420bb3e0ec8d378ea4076a04ea9dcad02ab4fdfe6dc404ccf9a1d8",
+      "bytes": 202816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/element.n3",
+      "sha256": "3e4907c7717ed916181d5c1a7fa8aa1ec51ab3f9dbf4aa4d887203a6197774cf",
+      "bytes": 23069
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/element.q42",
+      "sha256": "29f0bba0163cfe648c4ef15432197cdada67b4e44f6957d67619e42e3f2e9311",
+      "bytes": 9428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/element.shacl.ttl",
+      "sha256": "c83b46d9beb32845cc6914cbfdb6e6446131ba86094d04ece7e4084350e0d248",
+      "bytes": 1033
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/element.shex",
+      "sha256": "eed9280a7b57d71d5bd87168f67e7a3b5ecee67f03482def13946b9cd125e229",
+      "bytes": 291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "0a9b971fde809432c0fd3f7a551fa4d3be235faaa1ddb772691ae35ff4107792",
+      "bytes": 1149
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/partonomy-rules.n3",
+      "sha256": "6b01d0e2e31031ad6ed8e03e38378f85003f058d4b9ae7a03489d643b85d8fd8",
+      "bytes": 387
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/retro-sternal-anterior-mediastinal-cavity.10d",
+      "sha256": "9285bdb92032a0838d827bac8b40582423562bcc383d03d00e7e92f18bcd4f5a",
+      "bytes": 295680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/retro-sternal-anterior-mediastinal-cavity.sdfb",
+      "sha256": "82cd5b812cfc5f9566f9bb97b02748f8fab315891a63fbe9d8986963ccdb7e9b",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/semantic-parity.json",
+      "sha256": "b30cd47053c26a0ea12c081042850166ea14c4ee0381a0506db41c4cef7a77b8",
+      "bytes": 294055
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/source-register.json",
+      "sha256": "d633c9d07df98575ab8103011d2ac39f7cc58a62173bb35f43de5ba21c781c22",
+      "bytes": 3001
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/species.md",
+      "sha256": "212052fefa4f06742985a617a6a1db99ca585a751cfc4e85cf19eec010a8ec16",
+      "bytes": 1469
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/authoring/author.py",
+      "sha256": "ae469dfbb51cf1ee6bfe4e6589baa781acfc09b6da14642dd6a5a34e155d91e8",
+      "bytes": 13370
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/authoring/complete.py",
+      "sha256": "59d26bfc49912087465b8372c7cd392a1ae4eca23271db1289805df5bb5232b4",
+      "bytes": 14653
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/authoring/joint.vibe",
+      "sha256": "1cb253645863e69e7cb773ac970c20a46e723db9b4743a3c318e735b62efebb4",
+      "bytes": 99449
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/authoring/retrosternal.vibe",
+      "sha256": "de65242d2e3996d0bd793f3e4b2b2c50bf6f9571373b235e2bc4b91ca8ffa257",
+      "bytes": 74003
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/authoring/semantics.py",
+      "sha256": "1d14e5efe136c6c567e3b14db7c10d42bc9635fa5364fe0adee03c362a4193a9",
+      "bytes": 9036
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/authoring/whole.vibe",
+      "sha256": "d4afcbe059d21a10f9a7ecd903bc5a9666f909a22b467b69384a3db47c8fec27",
+      "bytes": 481046
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/rights/authorship.n3",
+      "sha256": "181bf751dc1e96860aef05df3bd9941ab42333b7746f85f5366f21ac0d360082",
+      "bytes": 596
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/axial-prevascular-compartment-registered-companion.json",
+      "sha256": "dfa48995f492b78962a8e34e599227672cf4e3cba4eb3e07e23ea5eb84c1b47c",
+      "bytes": 974
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/axial-sternocostal-articulation.json",
+      "sha256": "54ca98c070fc86f6153b684dadf2f5dd00a14cb92808cd1eeb2cf12431ac5a15",
+      "bytes": 958
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/coronal-sternocostal-arches.json",
+      "sha256": "08df6258d56fd3631653cc24a297c9fcbef96a4d49cffe558fa20d707cc3903f",
+      "bytes": 960
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/midsagittal-manubriosternal-angle.json",
+      "sha256": "5423ba4395dc104bb0347b26ce6a105cf2e8ddf190696f87a2a4ad8c6ae04694",
+      "bytes": 953
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/export/sections/sagittal-third-sternocostal-synovial-cleft-companion.json",
+      "sha256": "937acee15d6fabd0c8876bc15326f66a06c823083f1e0e1b91127af89d94256f",
+      "bytes": 1274
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-retrosternal/front-view-assumed.png",
+      "sha256": "7babd407a812b72beb2f83cac8d423d2174be44d270de86797b169309cff7e76",
+      "bytes": 273945
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-retrosternal/index.html",
+      "sha256": "4b8e4be173edfc9d6d4ab01e2241c307148b102b49056a952694933fbbeb3d98",
+      "bytes": 985161
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-retrosternal/review-receipt.json",
+      "sha256": "3becaf1f07f1b123c7b1e801a5de6131c12be3e5b3242ac55f9f62820e5e7792",
+      "bytes": 3705
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-retrosternal/side-view-assumed.png",
+      "sha256": "0f76a9582702af36b8ab02621ec9f5f47635d4ec6b9d661d6fbbc698d3dcf6f8",
+      "bytes": 164326
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-retrosternal/three-quarter-view-assumed.png",
+      "sha256": "101d6c8ce7cc617facff48d7095249f704010746734303fc44a58519534fa40f",
+      "bytes": 283666
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-joint/front-view-assumed.png",
+      "sha256": "4a6c0e70f9ff31e8f43ec66c699976840e0ff835d2362bde831cb031296e57ec",
+      "bytes": 173706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-joint/index.html",
+      "sha256": "baa79fc32b99877eea6fe1d6657249cf9d06db058422f88af8642a88d5ab80de",
+      "bytes": 775017
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-joint/review-receipt.json",
+      "sha256": "691adef0ba2d7f4ec879749a2f13d96ca9b2d2c36af794e2333d73bab61e84db",
+      "bytes": 3763
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-joint/side-view-assumed.png",
+      "sha256": "a2c1bf817e969c3475b4d6d69316e3c6c53eb45e3a17a461cc1bfb15f12ef43e",
+      "bytes": 208953
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/canonical/supplementary-joint/three-quarter-view-assumed.png",
+      "sha256": "ff1588970eec77fa04926eb7071f315494b52aac19c06b9cbdf264419a0cb8bb",
+      "bytes": 181643
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-sternum-costal-cage-r2/native-a/field-retrosternal/source.vibe",
+      "sha256": "8e7ffa458ce9755db936e3798df6c499358296a6451c9ce73f5285497d21bf23",
+      "bytes": 62608
+    }
+  ]
+}
